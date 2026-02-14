@@ -1,0 +1,34 @@
+/*
+ * imageCore.hpp
+ *
+ *  Created on: May 5, 2021
+ *      Author: jbolt
+ */
+
+
+#include <string>
+#include "botImages.hpp"
+
+
+#ifndef IMAGING_IMAGECORE_HPP_
+#define IMAGING_IMAGECORE_HPP_
+
+//888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+//				Class Definition
+//888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+class ScreenImage : public BotImages
+{
+	private:
+		Mat screenCapture;
+
+	public:
+		void captureScreenMat(RECT windowsize);
+		void screenCapDimenstions();
+		Mat getScreenCapture();
+
+};
+
+
+
+
+#endif /* IMAGING_IMAGECORE_HPP_ */

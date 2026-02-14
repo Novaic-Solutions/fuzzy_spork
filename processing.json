@@ -1,0 +1,248 @@
+
+{
+        "SetType": 0,
+        "TaskSet": [
+                {
+                        "Name": "StartProcessing",
+                        "Actions": [
+                                {
+                                        "actionType": 1,
+                                        "actionInfo": 2,
+                                        "imageName": "processing_button",
+                                        "mouseButton": "left",
+                                        "monitor": false,
+                                        "returnData": false
+                                },
+                                {
+                                        "actionType": 1,
+                                        "actionInfo": 0,
+                                        "scrollToFind": 16,
+                                        "imageName": "storage_material_1",
+                                        "mouseButton": "left",
+                                        "monitor": false,
+                                        "returnData": false
+                                },
+                                {
+                                        "actionInfo": 4,
+                                        "condition": {
+                                                "checkType": "enum",
+                                                "name": "proc_material",
+                                                "check": [2, 3],
+                                                "operator": "or"
+                                        },
+                                        "Actions": [
+                                                {
+                                                        "actionType": 1,
+                                                        "actionInfo": 0,
+                                                        "scrollToFind": 16,
+                                                        "imageName": "storage_material_2",
+                                                        "mouseButton": "left",
+                                                        "monitor": false,
+                                                        "returnData": false
+                                                }
+                                        ]
+                                },
+                                {
+                                        "actionType": 1,
+                                        "actionInfo": 2,
+                                        "imageName": "mass_proc_button",
+                                        "mouseButton": "left",
+                                        "monitor": false,
+                                        "returnData": false
+                                },
+                                {
+                                        "actionType": 2,
+                                        "actionInfo": 2,
+                                        "monitorName": "WaitForProcBarAppear"
+                                },
+                                {
+                                        "actionType": 2,
+                                        "actionInfo": 2,
+                                        "monitorName": "WaitForProcBarDisappear"
+                                },
+                                {
+                                        "actionType": 2,
+                                        "actionInfo": 2,
+                                        "monitorName": "WaitForOnePercentAppear"
+                                },
+                                {
+                                        "actionType": 2,
+                                        "actionInfo": 2,
+                                        "monitorName": "WaitForOnePercentAppearDisappear"
+                                }
+                        ]
+                },
+                {
+                        "Name": "AccessStorage",
+                        "Actions": [
+                                {
+                                        "actionType": 6,
+                                        "actionInfo": 3,
+                                        "button": "r",
+                                        "delay": 1000
+                                },
+                                {
+                                        "actionType": 6,
+                                        "actionInfo": 3,
+                                        "button": "2",
+                                        "delay": 1000
+                                }
+                        ]
+                },
+                {
+                        "Name": "StoreProcessedMaterials",
+                        "Actions":[
+                                {
+                                        "actionType": 1,
+                                        "actionInfo": 0,
+                                        "scrollToFind": 16,
+                                        "imageName": "inventory_material_1",
+                                        "mouseButton": "left",
+                                        "monitor": false,
+                                        "returnData": false
+                                },
+                                {
+                                        "actionType": 6,
+                                        "actionInfo": 3,
+                                        "button": "f",
+                                        "delay": 1000
+                                },
+                                {
+                                        "actionType": 6,
+                                        "actionInfo": 3,
+                                        "button": "enter",
+                                        "delay": 1000
+                                },
+                                {
+                                        "actionType": 7,
+                                        "actionInfo": 3,
+                                        "coords": [50.50]
+                                },
+                                {
+                                        "actionInfo": 4,
+                                        "condition": {
+                                                "checkType": "enum",
+                                                "name": "proc_material",
+                                                "check": [0, 3],
+                                                "operator": "or"
+                                        },
+                                        "Actions": [
+                                                {
+                                                        "actionType": 1,
+                                                        "actionInfo": 0,
+                                                        "scrollToFind": 16,
+                                                        "imageName": "inventory_material_2",
+                                                        "mouseButton": "left",
+                                                        "monitor": false,
+                                                        "returnData": false
+                                                },
+                                                {
+                                                        "actionType": 6,
+                                                        "actionInfo": 3,
+                                                        "button": "f",
+                                                        "delay": 1000
+                                                },
+                                                {
+                                                        "actionType": 6,
+                                                        "actionInfo": 3,
+                                                        "button": "enter",
+                                                        "delay": 1000
+                                                },
+                                                {
+                                                        "actionType": 7,
+                                                        "actionInfo": 3,
+                                                        "coords": [50.50]
+                                                }
+                                        ]
+                                }
+                        ]
+                }
+        ],
+        "MonitorSet": [
+                {
+                        "Name": "WaitForProcBarAppear",
+                        "Monitor": {
+                                "Request": {
+                                        "searchArea": [],
+                                        "imageName": "processing_bar_G",
+                                        "type": 0
+                                },
+                                "Event": {
+                                        "type": 4,
+                                        "imageName": "processing_bar_G",
+                                        "searchArea": [],
+                                        "midPoint": []
+                                }
+
+                        }
+                },
+                {
+                        "Name": "WaitForProcBarDisappear",
+                        "Monitor": {
+                                "Request": {
+                                        "searchArea": [],
+                                        "imageName": "processing_bar_G",
+                                        "type": 1
+                                },
+                                "Event": {
+                                        "type": 4,
+                                        "imageName": "processing_bar_G",
+                                        "searchArea": [],
+                                        "midPoint": []
+                                }
+
+                        }
+                },
+                {
+                        "Name": "WaitForOnePercentAppear",
+                        "Monitor": {
+                                "Request": {
+                                        "searchArea": [],
+                                        "imageName": "processing_bar_oneper",
+                                        "type": 0
+                                },
+                                "Event": {
+                                        "type": 4,
+                                        "imageName": "processing_bar_oneper",
+                                        "searchArea": [],
+                                        "midPoint": []
+                                }
+
+                        }
+                },
+                {
+                        "Name": "WaitForOnePercentAppearDisappear",
+                        "Monitor": {
+                                "Request": {
+                                        "searchArea": [],
+                                        "imageName": "processing_bar_oneper",
+                                        "type": 1
+                                },
+                                "Event": {
+                                        "type": 4,
+                                        "imageName": "processing_bar_oneper",
+                                        "searchArea": [],
+                                        "midPoint": []
+                                }
+
+                        }
+                },
+                {
+                        "Name": "WatchForOverweight",
+                        "Monitor": {
+                                "Request": {
+                                        "searchArea": [],
+                                        "imageName": "overweight_icon",
+                                        "type": 0
+                                },
+                                "Event": {
+                                        "type": 5,
+                                        "imageName": "overweight_icon",
+                                        "searchArea": [],
+                                        "midPoint": []
+                                }
+
+                        }
+                }
+        ]
+}

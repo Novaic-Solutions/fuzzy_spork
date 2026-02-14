@@ -1,0 +1,154 @@
+[
+	{
+		"type": 0,
+		"actions": [
+			{
+				"eventType": 0,
+				"subType": 1,
+				"imageObject": obj,
+				"imageName": "processing_button",
+				"waitForImage": False,
+				"getImageCoords": False,
+				"mouseButton": "left"
+			},
+			{
+				"eventType": 0,
+				"subType": 1,
+				"imageObject": obj,
+				"imageName": "storage_material_1",
+				"waitForImage": False,
+				"getImageCoords": False,
+				"mouseButton": "left"
+			},
+			{
+				"eventType": 0,
+				"subType": 4,
+				"condition": {
+					"enum": "proc_material",
+					"check": [2,3]
+				},
+				"actions": [{
+					"eventType": 0,
+					"subType": 1,
+					"imageObject": obj,
+					"waitForImage": False,
+					"imageName":"storage_material_2",
+					"getImageCoords": False,
+					"mouseButton": "left"
+				}]
+			},
+			{
+				"eventType": 0,
+				"subType": 1,
+				"imageObject": obj,
+				"imageName": "mass_proc_button",
+				"waitForImage": False,
+				"getImageCoords": False,
+				"mouseButton": "left"
+			},
+			{
+				"eventType": 0,
+				"subType": 2,
+				"imageObject": obj,
+				"imageName": "proccessing_bar_G",
+				"waitForImage": True,
+				"getImageCoords": False
+			},
+			{
+				"eventType": 0,
+				"subType": 2,
+				"imageObject": obj,
+				"imageName": "processing_bar_oneper",
+				"waitForImage": True,
+				"getImageCoords": False
+			},
+			{
+				"eventType": 0,
+				"subType": 2,
+				"imageObject": obj,
+				"imageName": "processing_bar",
+				"waitForImage": True,
+				"getImageCoords": False
+			},
+			{
+				"eventType": 0,
+				"subType": 2,
+				"imageObject": obj,
+				"imageName": "overweight_icon",
+				"waitForImage": True,
+				"getImageCoords": False
+			},
+			{
+				"eventType": 0,
+				"subType": 6,
+				"button": "r",
+				"delay": 1000
+			},
+			{
+				"eventType": 0,
+				"subType": 6,
+				"button": "2",
+				"delay": 1000
+			},
+			{
+				"eventType": 0,
+				"subType": 1,
+				"imageObject": obj,
+				"waitForImage": False,
+				"imageName":"inventory_material_1",
+				"getImageCoords": False,
+				"mouseButton": "right"
+			},
+			{
+				"eventType": 0,
+				"subType": 6,
+				"button": "f",
+				"delay": 1000
+			},
+			{
+				"eventType": 0,
+				"subType": 6,
+				"button": "enter",
+				"delay": 1000
+			},
+			{
+				"eventType": 0,
+				"subType": 7,
+				"coords": [50,50]
+			},
+			{
+				"eventType": 4,
+				"condition": {
+					"enum": "proc_material",
+					"check": [0,3]
+				},
+				"actions": [{
+					"eventType": 0,
+					"subType": 1,
+					"imageObject": obj,
+					"waitForImage": False,
+					"imageName":"inventory_material_2",
+					"getImageCoords": False,
+					"mouseButton": "right"
+				},
+				{
+					"eventType": 0,
+					"subType": 6,
+					"button": "f",
+					"delay": 1000
+				},
+				{
+					"eventType": 0,
+					"subType": 6,
+					"button": "enter",
+					"delay": 1000
+				},
+				{
+					"eventType": 0,
+					"subType": 7,
+					"coords": [50,50]
+				}]
+			}
+		]
+	}
+]

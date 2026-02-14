@@ -1,0 +1,1628 @@
+{
+    "images_location": "/images/",
+    "locations": {
+        "anchor_icon": [1970, 440, 240, 150],
+        "barter_button": [2125, 500, 150, 125],
+        "barter_window": [0, 0, 2500, 1400],
+        "cont_exchange_button": [1275, 780, 325, 500],
+        "cargo_window": [929, 414, 697, 582],
+        "favorites_window": [1850, 0, 500, 450],
+        "ilya_storage": [1264, 510, 357, 320],
+        "ilya_shop_inventory": [2066, 416, 370, 380],
+        "inventory_area": [2095, 390, 600, 600],
+        "main_menu_window": [0, 0, 513, 140],
+        "materials": [1160, 320, 380, 660],
+        "mass_proc_button": [1018, 909, 385, 155],
+        "mount_icon": [900, 400, 400, 400],
+        "overweight_icon": [2187, 109, 38, 32],
+        "open_storage_icon": [673, 245, 1135, 762],
+        "progress_bar": [1161, 1201, 5, 23],
+        "processing_button": [1600, 875, 500, 200],
+        "proc_button_window": [750, 500, 400, 175],
+        "ship_icon": [50, 75, 50, 60],
+        "ship_inventory": [940, 510, 225, 185],
+        "start_button": [930, 920, 260, 200],
+        "storage_button": [501, 722, 450, 275],
+        "storage_area": [1676, 414, 465, 515],
+        "wharf_menu": [0, 0, 394, 500],
+        "wharf_manager_interact": [825, 360, 950, 450]
+    },
+    "ui": {
+        "images": [{
+                "image_name": "barterWindow.png",
+                "search_area":  [500, 300, 1000, 700],
+                "path": ""
+            }, {
+                "image_name": "favorites_window.png",
+                "search_area": [1550, 30, 980, 570],
+                "path": ""
+            },
+            {
+                "image_name": "overweight_icon.png",
+                "search_area": [2187, 109, 38, 32],
+                "path": ""
+            }, {
+                "image_name": "processing_bar.png",
+                "search_area": [1161, 1201, 5, 23],
+                "path": ""
+            }, {
+                "image_name": "proc_bar_progress.png",
+                "search_area": [1161, 1201, 5, 23],
+                "path": ""
+            }, {
+                "image_name": "processing_bar_g.png",
+                "search_area": [1161, 1201, 5, 23],
+                "path": ""
+            }, {
+                "image_name": "processing_bar_oneper.png",
+                "search_area": [1161, 1201, 5, 23],
+                "path": ""
+            }, {
+                "image_name": "mass_proc_button.png",
+                "search_area": [1018, 909, 385, 155],
+                "path": ""
+            }, {
+                "image_name": "processing_button.png",
+                "search_area": [1686, 907, 325, 150],
+                "path": ""
+            }, {
+                "image_name": "main_menu_window.png",
+                "search_area": [0, 0, 513, 140],
+                "path": ""
+            }, {
+                "image_name": "mount_icon.png",
+                "search_area": [900, 400, 400, 400],
+                "path": ""
+            }, {
+                "image_name": "wharf_manager_interact.png",
+                "search_area": [825, 360, 950, 450],
+                "path": ""
+            }
+        ]
+    },
+    "process": {
+        "images": [{
+                "image_name": "Ash_Plank.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Ash_Plywood.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Ash_Timber.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Birch_Plank.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Birch_Plywood.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Birch_Timber.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Cedar_Plank.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Cedar_Plywood.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Cedar_Timber.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Coal.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Copper_Ingot.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Copper_Ore.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Copper_Shard.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Fir_Plank.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Fir_Plywood.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Fir_Timber.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Ash_Plank.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Ash_Plywood.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Birch_Plank.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Birch_Plywood.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Cedar_Plank.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Cedar_Plywood.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Brass.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Bronze.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Copper_Ingot.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Copper_Shard.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Fir_Plank.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Fir_Plywood.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Iron_Ingot.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Iron_Shard.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            },{
+                "image_name": "Inv_Maple_Plank.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            },{
+                "image_name": "Inv_Maple_Plywood.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Pine_Plank.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Pine_Plywood.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Steel.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Thornwood_Plank.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Thornwood_Plywood.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Thuja_Plank.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Thuja_Plywood.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Tin_Ingot.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Tin_Shard.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Zinc_Ingot.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Inv_Zinc_Shard.png",
+                "search_area": [2095, 390, 600, 600],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Iron_Ingot.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Iron_Ore.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Iron_Shard.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Maple_Plank.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Maple_Timber.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Pine_Plank.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Pine_Plywood.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Pine_Timber.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Steel.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            },{
+                "image_name": "Thornwood_Timber.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            },{
+                "image_name": "Thuja_Timber.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            },{
+                "image_name": "Thuja_Plank.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Tin_Ingot.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Tin_Ore.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Tin_Shard.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Zinc_Ingot.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Zinc_Ore.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }, {
+                "image_name": "Zinc_Shard.png",
+                "search_area": [1676, 414, 465, 515],
+                "path": "/images/Processing/"
+            }
+        ],
+        "items": {
+            "Iron_Shard": {
+                "materialType": 0,
+                "storageMats": ["Iron_Ore"],
+                "inventoryMats": ["Inv_Iron_Shard", "Inv_Iron_Ingot"]
+            },
+            "Iron_Ingot": {
+                "materialType": 1,
+                "storageMats": ["Iron_Shard"],
+                "inventoryMats": ["Inv_Iron_Ingot"]
+            },
+            "Copper_Shard": {
+                "materialType": 0,
+                "storageMats": ["Copper_Ore"],
+                "inventoryMats": ["Inv_Copper_Shard", "Inv_Copper_Ingot"]
+            },
+            "Copper_Ingot": {
+                "materialType": 1,
+                "storageMats": ["Copper_Shard"],
+                "inventoryMats": ["Inv_Copper_Ingot"]
+            },
+            "Zinc_Shard": {
+                "materialType": 0,
+                "storageMats": ["Zinc_Ore"],
+                "inventoryMats": ["Inv_Zinc_Shard", "Inv_Zinc_Ingot"]
+            },
+            "Zinc_Ingot": {
+                "materialType": 1,
+                "storageMats": ["Zinc_Shard"],
+                "inventoryMats": ["Inv_Zinc_Ingot"]
+            },
+            "Tin_Shard": {
+                "materialType": 0,
+                "storageMats": ["Tin_Ore"],
+                "inventoryMats": ["Inv_Tin_Shard", "Inv_Tin_Ingot"]
+            },
+            "Tin_Ingot": {
+                "materialType": 1,
+                "storageMats": ["Tin_Shard"],
+                "inventoryMats": ["Inv_Tin_Ingot"]
+            },
+            "Pine_Plank": {
+                "materialType": 0,
+                "storageMats": ["Pine_Timber"],
+                "inventoryMats": ["Inv_Pine_Plank", "Inv_Pine_Plywood"]
+            },
+            "Pine_Plywood": {
+                "materialType": 1,
+                "storageMats": ["Pine_Plank"],
+                "inventoryMats": ["Inv_Pine_Plywood"]
+            },
+            "Cedar_Plank": {
+                "materialType": 0,
+                "storageMats": ["Cedar_Timber"],
+                "inventoryMats": ["Inv_Cedar_Plank", "Inv_Cedar_Plywood"]
+            },
+            "Cedar_Plywood": {
+                "materialType": 1,
+                "storageMats": ["Cedar_Plank"],
+                "inventoryMats": ["Inv_Cedar_Plywood"]
+            },
+            "Fir_Plank": {
+                "materialType": 0,
+                "storageMats": ["Fir_Timber"],
+                "inventoryMats": ["Inv_Fir_Plank", "Inv_Fir_Plywood"]
+            },
+            "Fir_Plywood": {
+                "materialType": 1,
+                "storageMats": ["Fir_Plank"],
+                "inventoryMats": ["Inv_Fir_Plywood"]
+            },
+            "Birch_Plank": {
+                "materialType": 0,
+                "storageMats": ["Birch_Timber"],
+                "inventoryMats": ["Inv_Birch_Plank", "Inv_Birch_Plywood"]
+            },
+            "Birch_Plywood": {
+                "materialType": 1,
+                "storageMats": ["Birch_Plank"],
+                "inventoryMats": ["Inv_Birch_Plywood"]
+            },
+            "Ash_Plank": {
+                "materialType": 0,
+                "storageMats": ["Ash_Timber"],
+                "inventoryMats": ["Inv_Ash_Plank", "Inv_Ash_Plywood"]
+            },
+            "Ash_Plywood": {
+                "materialType": 1,
+                "storageMats": ["Ash_Plank"],
+                "inventoryMats": ["Inv_Ash_Plywood"]
+            },
+            "Maple_Plank": {
+                "materialType": 0,
+                "storageMats": ["Maple_Timber"],
+                "inventoryMats": ["Inv_Maple_Plank", "Inv_Maple_Plywood"]
+            },
+            "Maple_Plywood": {
+                "materialType": 1,
+                "storageMats": ["Maple_Plank"],
+                "inventoryMats": ["Inv_Maple_Plywood"]
+            },
+            "Fir_Plank": {
+                "materialType": 0,
+                "storageMats": ["Thornwood_Timber"],
+                "inventoryMats": ["Inv_Thornwood_Plank", "Inv_Thornwood_Plywood"]
+            },
+            "Thuja_Plank": {
+                "materialType": 1,
+                "storageMats": ["Thuja_Timber"],
+                "inventoryMats": ["Inv_Thuja_Plank","Inv_Thuja_Plywood"]
+            },
+            "Thuja_Plywood": {
+                "materialType": 1,
+                "storageMats": ["Thuja_Plank"],
+                "inventoryMats": ["Inv_Thuja_Plywood"]
+            },
+            "Steel": {
+                "materialType": 2,
+                "storageMats": ["Iron_Shard", "Coal"],
+                "inventoryMats": ["Inv_Steel"]
+            },
+            "Brass": {
+                "materialType": 2,
+                "storageMats": ["Zinc_Shard", "Copper_Shard"],
+                "inventoryMats": ["Inv_Brass"]
+            },
+            "Bronze": {
+                "materialType": 2,
+                "storageMats": ["Copper_Shard", "Tin_Shard"],
+                "inventoryMats": ["Inv_Bronze"]
+            }
+
+        }
+    },
+    "gather": {
+        "gathering_profile": "/gathering/test_prof.yaml"
+    },
+    "barter": {
+        "images": {
+            "items": {
+                "storage": [{
+                        "image_name": "37_year_old_herbal_wine.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "102_year_old_golden_herb.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "amethyst_fragment.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "ancient_orders.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "ancient_urn_piece.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "azure_quartz.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "balanced_stone_pagoda.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "big_stone_slab.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "blue_candle_bundle.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "boatmans_manual.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "bronze_candlestick.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "cheery_tree_seed_pouch.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "chewy_raw_gizzard.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "conch_shell_ornament.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "cron_castle_gold_coin.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "dried_blue_rose.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "elixir_of_youth.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "faded_gold_dragon_figurine.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "fertile_soil.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "filtered_drinking_water.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "giant_fish_bone.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "golden_fish_scale.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "golden_sand.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "gooey_monster_blood.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "green_salt_lump.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "headless_dragon_figurine.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "islanders_lunchbox.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "lopters_fishnet.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "luxury_patterned_fabric.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "marine_knights_helm.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "marine_knights_spear.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "monster_tentacle.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "mysterious_rock.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "narvo_sea_cucumber.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "naval_ration.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "octagonal_box.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "old_hourglass.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "opulent_marble.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "opulent_thread_spool.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "panacea.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "pirate_gold_coin.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "pirate_ship_mast.png",
+                        "search_area": [1265, 508, 350, 295],
+                        "path": "Bartering/storage_items/"
+                    }
+                ],
+                "menu": [{
+                        "image_name": "37_year_old_herbal_wine.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "102_year_old_golden_herb.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "amethyst_fragment.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "ancient_orders.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "ancient_urn_piece.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "azure_quartz.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "balanced_stone_pagoda.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "big_stone_slab.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "blue_candle_bundle.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "boatmans_manual.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "bronze_candlestick.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "cheery_tree_seed_pouch.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "chewy_raw_gizzard.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "conch_shell_ornament.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "cron_castle_gold_coin.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "dried_blue_rose.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "elixir_of_youth.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "faded_gold_dragon_figurine.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "fertile_soil.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "filtered_drinking_water.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "giant_fish_bone.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "golden_fish_scale.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "golden_sand.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "gooey_monster_blood.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "green_salt_lump.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "headless_dragon_figurine.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "islanders_lunchbox.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "lopters_fishnet.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "luxury_patterned_fabric.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "marine_knights_helm.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "marine_knights_spear.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "monster_tentacle.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "mysterious_rock.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "narvo_sea_cucumber.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "naval_ration.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "octagonal_box.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "old_hourglass.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "opulent_marble.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "opulent_thread_spool.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "panacea.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "pirate_gold_coin.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "pirate_ship_mast.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "pirates_gunpowder.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "pirates_key.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "pirates_supply_box.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "portrait_of_the_ancient.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "raft_toy.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "rakeflower_seed_pouch.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "rare_herb_pile.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "roa_flower_seed_pouch.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "round_knife.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "scout_binoculars.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "sea_survival_kit.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "seashell_deco.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "skull_decorated_teacup.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "skull_symbol_carpet.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "solidified_lava.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "stained_seagull_figurine.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "stalactite_fragment.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "statues_tear.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "stolen_pirate_dagger.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "supreme_gold_candlestick.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "supreme_oyster_box.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "taxidermied_morpho_butterfly.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "taxidermied_white_catterpillar.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "torn_pirate_treasure_map.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "unidentified_ancient_mural.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "urchin_spine.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }, {
+                        "image_name": "weasel_leather_coat.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/barter_menu_items/"
+                    }
+                ],
+                "inventory": [{
+                        "image_name": "37_year_old_herbal_wine.png",
+                        "search_area": [2067, 494, 375, 380],
+                        "path": "Bartering/inventory_items/"
+                    }, {
+                        "image_name": "102_year_old_golden_herb.png",
+                        "search_area": [2067, 494, 375, 380],
+                        "path": "Bartering/inventory_items/"
+                    }, {
+                        "image_name": "elixir_of_youth.png",
+                        "search_area": [2067, 494, 375, 380],
+                        "path": "Bartering/inventory_items/"
+                    }, {
+                        "image_name": "faded_gold_dragon_figurine.png",
+                        "search_area": [2067, 494, 375, 380],
+                        "path": "Bartering/inventory_items/"
+                    }, {
+                        "image_name": "golden_fish_scale.png",
+                        "search_area": [2067, 494, 375, 380],
+                        "path": "Bartering/inventory_items/"
+                    }, {
+                        "image_name": "luxury_patterned_fabric.png",
+                        "search_area": [2067, 494, 375, 380],
+                        "path": "Bartering/inventory_items/"
+                    }, {
+                        "image_name": "mysterious_rock.png",
+                        "search_area": [2067, 494, 375, 380],
+                        "path": "Bartering/inventory_items/"
+                    }, {
+                        "image_name": "octagonal_box.png",
+                        "search_area": [2067, 494, 375, 380],
+                        "path": "Bartering/inventory_items/"
+                    }, {
+                        "image_name": "portrait_of_the_ancient.png",
+                        "search_area": [2067, 494, 375, 380],
+                        "path": "Bartering/inventory_items/"
+                    }, {
+                        "image_name": "statues_tear.png",
+                        "search_area": [2067, 494, 375, 380],
+                        "path": "Bartering/inventory_items/"
+                    }, {
+                        "image_name": "supreme_gold_candlestick.png",
+                        "search_area": [2067, 494, 375, 380],
+                        "path": "Bartering/inventory_items/"
+                    }, {
+                        "image_name": "taxidermied_morpho_butterfly.png",
+                        "search_area": [2067, 494, 375, 380],
+                        "path": "Bartering/inventory_items/"
+                    }, {
+                        "image_name": "taxidermied_white_catterpillar.png",
+                        "search_area": [2067, 494, 375, 380],
+                        "path": "Bartering/inventory_items/"
+                    }
+                ],
+                "shipStorage": [{
+                        "image_name": "37_year_old_herbal_wine.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "102_year_old_golden_herb.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "amethyst_fragment.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "ancient_orders.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "ancient_urn_piece.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "azure_quartz.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "balanced_stone_pagoda.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "big_stone_slab.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "blue_candle_bundle.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "boatmans_manual.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "bronze_candlestick.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "cheery_tree_seed_pouch.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "chewy_raw_gizzard.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "conch_shell_ornament.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "cron_castle_gold_coin.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "dried_blue_rose.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "elixir_of_youth.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "faded_gold_dragon_figurine.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "fertile_soil.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "filtered_drinking_water.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "giant_fish_bone.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "golden_fish_scale.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "golden_sand.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "gooey_monster_blood.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "green_salt_lump.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "headless_dragon_figurine.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "islanders_lunchbox.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "lopters_fishnet.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "luxury_patterned_fabric.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "marine_knights_helm.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "marine_knights_spear.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "monster_tentacle.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "mysterious_rock.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "narvo_sea_cucumber.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "naval_ration.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "octagonal_box.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "old_hourglass.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "opulent_marble.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "opulent_thread_spool.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "panacea.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "pirate_gold_coin.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "pirate_ship_mast.png",
+                        "search_area": [938, 508, 225, 180],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "pirates_gunpowder.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "pirates_key.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "pirates_supply_box.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "portrait_of_the_ancient.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "raft_toy.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "rakeflower_seed_pouch.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "rare_herb_pile.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "roa_flower_seed_pouch.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "round_knife.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "scout_binoculars.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "sea_survival_kit.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "seashell_deco.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "skull_decorated_teacup.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "skull_symbol_carpet.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "solidified_lava.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "stained_seagull_figurine.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "stalactite_fragment.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "statues_tear.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "stolen_pirate_dagger.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "supreme_gold_candlestick.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "supreme_oyster_box.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "taxidermied_morpho_butterfly.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "taxidermied_white_catterpillar.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "torn_pirate_treasure_map.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "unidentified_ancient_mural.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "urchin_spine.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }, {
+                        "image_name": "weasel_leather_coat.png",
+                        "search_area": [0, 0, 0, 0],
+                        "path": "Bartering/storage_items/"
+                    }
+                ]
+            },
+            "ui": [
+                {
+                    "image_name":"barter_path_icon.png",
+                    "search_area":[0,0,0,0],
+                    "path": "Bartering/",
+                    "threshold": 0.05
+                },
+                {
+                    "image_name": "hide_completed.png",
+                    "search_area": [16, 74, 28, 12],
+                    "path": "Bartering/"
+                },
+                {
+                    "image_name": "depart_button.png",
+                    "search_area": [1900, 475, 400, 325],
+                    "path": "Bartering/"
+                },
+                {
+                    "image_name": "barter_button.png",
+                    "search_area": [1900, 475, 400, 325],
+                    "path": "Bartering/"
+                },
+                {
+                    "image_name": "anchor_icon.png",
+                    "search_area": [1900, 475, 400, 325],
+                    "path": "Bartering/"
+                },
+                {
+                    "image_name": "resupply.png",
+                    "search_area": [360, 150, 340, 200],
+                    "path": "Bartering/"
+                },
+                {
+                    "image_name": "load_cargo.png",
+                    "search_area": [360, 150, 340, 200],
+                    "path": "Bartering/"
+                },
+                {
+                    "image_name": "check_in.png",
+                    "search_area": [360, 80, 340, 120],
+                    "path": "Bartering/"
+                },
+                {
+                    "image_name": "check_out.png",
+                    "search_area": [360, 180, 300, 220],
+                    "path": "Bartering/"
+                },
+                {
+                    "image_name": "repair_dura.png",
+                    "search_area": [390, 225, 260, 200],
+                    "path": "Bartering/"
+                },
+                {
+                    "image_name" :"board_button.png",
+                    "search_area": [1900, 500, 350, 325],
+                    "path": "Bartering/"
+                },
+                {
+                     "image_name": "disembark_button.png",
+                    "search_area": [1900, 500, 350, 325],
+                    "path": "Bartering/"
+                },
+                {
+                    "image_name": "cont_exchange.png",
+                    "search_area": [1000, 700, 700, 200],
+                    "path": "Bartering/"
+                },
+                {
+                    "image_name": "carrack_checked_in.png",
+                    "search_area": [0, 200, 375, 375],
+                    "path": "Bartering/"
+                },
+                {
+                    "image_name": "carrack_checked_out.png",
+                    "search_area": [0, 75, 325, 425],
+                    "path": "Bartering/"
+                },
+                {
+                    "image_name": "repair_ship_gear.png",
+                    "search_area": [375, 215, 265, 210],
+                    "path": "Bartering/"
+                }
+
+            ]
+        },
+        "ui": {
+            "grade_dropdown": {
+                "drop": [628, 73],
+                "white": [628, 109],
+                "green": [628, 139],
+                "blue": [628, 172],
+                "yellow": [628, 207],
+                "orange": [628, 239]
+            },
+            "amount_dropdown": {
+                "drop": [379, 117],
+                "one_plus": [379, 153],
+                "two_plus": [379, 185],
+                "three_plus": [379, 218]
+            },
+            "barter_levels": {
+                "drop": [516, 120],
+                "tier1": [516, 186],
+                "tier2": [516, 219],
+                "tier3": [516, 253],
+                "tier4": [516, 287]
+            },
+            "favorites": [129, 28],
+            "ilya_wharf": [138, 151],
+            "refresh": [0,0]
+        },
+        "items":{
+            "37_year_old_herbal_wine": {
+                "image_name": "37_year_old_herbal_wine.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "102_year_old_golden_herb": {
+                "image_name": "102_year_old_golden_herb.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "amethyst_fragment": {
+                "image_name": "amethyst_fragment.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "ancient_orders": {
+                "image_name": "ancient_orders.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "ancient_urn_piece": {
+                "image_name": "ancient_urn_piece.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "azure_quartz": {
+                "image_name": "azure_quartz.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "balanced_stone_pagoda": {
+                "image_name": "balanced_stone_pagoda.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "big_stone_slab": {
+                "image_name": "big_stone_slab.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "blue_candle_bundle":{
+                "image_name": "blue_candle_bundle.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "boatmans_manual":{
+                "image_name": "boatmans_manual.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "bronze_candlestick":{
+                "image_name": "bronze_candlestick.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "cheery_tree_seed_pouch":{
+                "image_name": "cheery_tree_seed_pouch.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "chewy_raw_gizzard":{
+                "image_name": "chewy_raw_gizzard.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "conch_shell_ornament":{
+                "image_name": "conch_shell_ornament.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "cron_castle_gold_coin":{
+                "image_name": "cron_castle_gold_coin.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "dried_blue_rose":{
+                "image_name": "dried_blue_rose.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "elixir_of_youth":{
+                "image_name": "elixir_of_youth.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "faded_gold_dragon_figurine":{
+                "image_name": "faded_gold_dragon_figurine.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "fertile_soil":{
+                "image_name": "fertile_soil.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "filtered_drinking_water":{
+                "image_name": "filtered_drinking_water.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "giant_fish_bone":{
+                "image_name": "giant_fish_bone.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "golden_fish_scale":{
+                "image_name": "golden_fish_scale.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "golden_sand":{
+                "image_name": "golden_sand.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "gooey_monster_blood":{
+                "image_name": "gooey_monster_blood.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "green_salt_lump":{
+                "image_name": "green_salt_lump.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "headless_dragon_figurine":{
+                "image_name": "headless_dragon_figurine.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "islanders_lunchbox":{
+                "image_name": "islanders_lunchbox.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "lopters_fishnet":{
+                "image_name": "lopters_fishnet.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "luxury_patterned_fabric":{
+                "image_name": "luxury_patterned_fabric.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "marine_knights_helm":{
+                "image_name": "marine_knights_helm.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "marine_knights_spear":{
+                "image_name": "marine_knights_spear.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "monster_tentacle":{
+                "image_name": "monster_tentacle.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "mysterious_rock":{
+                "image_name": "mysterious_rock.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "narvo_sea_cucumber":{
+                "image_name": "narvo_sea_cucumber.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "naval_ration":{
+                "image_name": "naval_ration.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "octagonal_box":{
+                "image_name": "octagonal_box.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "old_hourglass":{
+                "image_name": "old_hourglass.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "opulent_marble":{
+                "image_name": "opulent_marble.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "opulent_thread_spool":{
+                "image_name": "opulent_thread_spool.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "panacea":{
+                "image_name": "panacea.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "pirate_gold_coin":{
+                "image_name": "pirate_gold_coin.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            },
+            "pirate_ship_mast":{
+                "image_name": "pirate_ship_mast.png",
+                "search_area": [1265, 508, 350, 295],
+                "path": "Bartering/storage_items/"
+            }
+        },
+        "barter_item_rows": {
+            "first_row": [
+                [12, 145, 226, 59],
+                [238, 145, 257, 59],
+                [496, 145, 265, 59]
+            ],
+            "second_row": [
+                [12, 209, 226, 59],
+                [238, 209, 257, 59],
+                [496, 209, 265, 59]
+            ],
+            "third_row": [
+                [12, 272, 226, 59],
+                [238, 272, 257, 59],
+                [496, 272, 265, 59]
+            ],
+            "fourth_row": [
+                [12, 336, 226, 59],
+                [238, 336, 257, 59],
+                [496, 336, 265, 59]
+            ],
+            "fifth_row": [
+                [12, 400, 226, 59],
+                [238, 400, 257, 59],
+                [496, 400, 265, 59]
+            ]
+        },
+        "grade_choice": {
+            "white": "white_grade.png",
+            "green": "green_grade.png",
+            "blue": "blue_grade.png",
+            "yellow": "yellow_grade.png",
+            "orange": "orange_grade.png"
+        },
+        "amount_choice": {
+            "0": "three_plus.png",
+            "1": "open_one_plus.png",
+            "2": "open_two_plus.png",
+            "3": "open_three_plus.png"
+        },
+        "level_choice": {
+            "white": "one_to_two.png",
+            "green": "two_to_three.png",
+            "blue": "three_to_four.png",
+            "yellow": "four_to_five.png"
+        },
+        "barter_items": {
+            "white": ["dried_blue_rose", "giant_fish_bone", "naval_ration", "raft_toy", "chewy_raw_gizzard", "ancient_urn_piece", "unidentified_ancient_mural", "cheery_tree_seed_pouch", "golden_sand", "roa_flower_seed_pouch", "stained_seagull_figurine", "rakeflower_seed_pouch", "fertile_soil", "pirates_gunpowder"],
+            "green": ["islanders_lunchbox", "cron_castle_gold_coin", "pirate_ship_mast", "opulent_marble", "filtered_drinking_water", "conch_shell_ornament", "supreme_oyster_box", "big_stone_slab", "narvo_sea_cucumber", "balanced_stone_pagoda", "sea_survival_kit", "monster_tentacle", "pirate_gold_coin", "urchin_spine"],
+            "blue": ["old_hourglass", "torn_pirate_treasure_map", "pirates_supply_box", "scout_binoculars", "stalactite_fragment", "skull_decorated_teacup", "round_knife", "gooey_monster_blood", "weasel_leather_coat", "skull_symbol_carpet", "rare_herb_pile", "lopters_fishnet", "ancient_orders", "blue_candle_bundle"],
+            "yellow": ["marine_knights_helm", "stolen_pirate_dagger", "opulent_thread_spool", "amethyst_fragment", "marine_knights_spear", "solidified_lava", "green_salt_lump", "boatmans_manual", "old_chest_with_gold_coins", "seashell_deco", "panacea", "headless_dragon_figurine", "bronze_candlestick", "pirates_key"],
+            "orange": ["octagonal_box", "37_year_old_herbal_wine", "azure_quartz", "taxidermied_morpho_butterfly", "statues_tear", "supreme_gold_candlestick", "faded_gold_dragon_figurine", "taxidermied_white_catterpillar", "golden_fish_scale", "102_year_old_golden_herb", "portrait_of_the_ancient", "elixir_of_youth", "luxury_patterned_fabric", "mysterious_rock"]
+        }
+    }
+}

@@ -1,0 +1,691 @@
+[
+    {
+        "SetType": 0,
+        "TaskSet": [
+                {
+                        "Name": "AccessStorage",
+                        "ActionSet": [
+                                {
+                                        "actionType": 7,
+                                        "actionInfo": 3,
+                                        "button": "r",
+                                        "delay": 500
+                                },
+                                {
+                                        "actionType": 7,
+                                        "actionInfo": 3,
+                                        "button": "2",
+                                        "delay": 500
+                                }
+                        ]
+                },
+                {
+                        "Name": "StartProcessing",
+                        "ActionSet": [
+                                {
+                                        "actionType": 2,
+                                        "actionInfo": 2,
+                                        "imageName": "processing_button",
+                                        "imageType": "Ui",
+                                        "mouseButton": "left",
+                                        "monitor": false,
+                                        "returnData": false
+                                },
+                                {
+                                        "actionType": 2,
+                                        "actionInfo": 0,
+                                        "scrollToFind": 16,
+                                        "imageName": "storage_material_1",
+                                        "imageType": "Processing",
+                                        "mouseButton": "right",
+                                        "monitor": false,
+                                        "returnData": false
+                                },
+                                {
+                                        "actionInfo": 4,
+                                        "actionType": 15,
+                                        "condition": {
+                                                "checkType": "enum",
+                                                "name": "proc_material",
+                                                "check": [2, 3],
+                                                "operator": "or"
+                                        },
+                                        "Actions": [
+                                                {
+                                                        "actionType": 8,
+                                                        "actionInfo": 3,
+                                                        "coords": [250,250],
+                                                        "delay": 1000
+                                                },
+                                                {
+                                                        "actionType": 2,
+                                                        "actionInfo": 0,
+                                                        "scrollToFind": 16,
+                                                        "imageName": "storage_material_2",
+                                                        "imageType": "Processing",
+                                                        "mouseButton": "right",
+                                                        "monitor": false,
+                                                        "returnData": false
+                                                }
+                                        ]
+                                },
+                                {
+                                        "actionType": 2,
+                                        "actionInfo": 2,
+                                        "imageName": "mass_proc_button",
+                                        "imageType": "Ui",
+                                        "mouseButton": "left",
+                                        "monitor": false,
+                                        "returnData": false
+                                },
+                                {
+                                        "actionType": 3,
+                                        "actionInfo": 2,
+                                        "monitorName": "WaitForProcBarAppear"
+                                },
+                                {
+                                        "actionType": 3,
+                                        "actionInfo": 2,
+                                        "monitorName": "WaitForProcBarDisappear"
+                                }
+                        ]
+                },
+                {
+                        "Name": "AccessStorage",
+                        "ActionSet": [
+                                {
+                                        "actionType": 7,
+                                        "actionInfo": 3,
+                                        "button": "r",
+                                        "delay": 1000
+                                },
+                                {
+                                        "actionType": 7,
+                                        "actionInfo": 3,
+                                        "button": "2",
+                                        "delay": 1000
+                                }
+                        ]
+                },
+                {
+                        "Name": "StoreProcessedMaterials",
+                        "ActionSet":[
+                                {
+                                        "actionType": 2,
+                                        "actionInfo": 0,
+                                        "scrollToFind": 16,
+                                        "imageName": "inventory_material_1",
+                                        "imageType": "Processing",
+                                        "mouseButton": "right",
+                                        "monitor": false,
+                                        "returnData": false
+                                },
+                                {
+                                        "actionType": 7,
+                                        "actionInfo": 3,
+                                        "button": "f",
+                                        "delay": 1000
+                                },
+                                {
+                                        "actionType": 7,
+                                        "actionInfo": 3,
+                                        "button": "enter",
+                                        "delay": 1000
+                                },
+                                {
+                                        "actionType": 8,
+                                        "actionInfo": 3,
+                                        "coords": [250,250],
+                                        "delay": 1000
+                                },
+                                {
+                                        "actionInfo": 4,
+                                        "actionType": 15,
+                                        "condition": {
+                                                "checkType": "enum",
+                                                "name": "proc_material",
+                                                "check": [0, 3],
+                                                "operator": "or"
+                                        },
+                                        "Actions": [
+                                                {
+                                                        "actionType": 2,
+                                                        "actionInfo": 0,
+                                                        "scrollToFind": 16,
+                                                        "imageName": "inventory_material_2",
+                                                        "imageType": "Processing",
+                                                        "mouseButton": "right",
+                                                        "monitor": false,
+                                                        "returnData": false
+                                                },
+                                                {
+                                                        "actionType": 7,
+                                                        "actionInfo": 3,
+                                                        "button": "f",
+                                                        "delay": 1000
+                                                },
+                                                {
+                                                        "actionType": 7,
+                                                        "actionInfo": 3,
+                                                        "button": "enter",
+                                                        "delay": 1000
+                                                },
+                                                {
+                                                        "actionType": 8,
+                                                        "actionInfo": 3,
+                                                        "coords": [250,250],
+                                                        "delay": 1000
+                                                }
+                                        ]
+                                },
+                                {
+                                        "actionType": 7,
+                                        "actionInfo": 3,
+                                        "button": "esc",
+                                        "delay": 1000
+                                },
+                                {
+                                        "actionType": 7,
+                                        "actionInfo": 3,
+                                        "button": "esc",
+                                        "delay": 1000
+                                }
+                        ]
+                }
+        ],
+        "MonitorSet": [
+                {
+                        "Name": "WaitForProcBarAppear",
+                        "Monitor": {
+                                "Request": {
+                                        "imageName": "processing_bar_g",
+                                        "imageType": "Ui",
+                                        "type": 0
+                                },
+                                "Event": {
+                                        "type": 4,
+                                        "imageName": "processing_bar_g",
+                                        "dependency": "None",
+                                        "searchArea": [],
+                                        "midPoint": []
+                                }
+
+                        }
+                },
+                {
+                    "Name": "WaitForProcessingBar",
+                    "Monitor": {
+                            "Request": {
+                                        "imageName": "proc_bar_progress",
+                                        "imageType": "Ui",
+                                        "type": 0
+                                },
+                                "Event": {
+                                        "type": 4,
+                                        "imageName": "proc_bar_progress",
+                                        "dependency": "WaitForProcBarAppear",
+                                        "searchArea": [],
+                                        "midPoint": []
+                                }
+
+                        }
+                },
+                {
+                        "Name": "WaitForProcBarDisappear",
+                        "Monitor": {
+                                "Request": {
+                                        "imageName": "proc_bar_progress",
+                                        "imageType": "Ui",
+                                        "type": 1
+                                },
+                                "Event": {
+                                        "type": 4,
+                                        "imageName": "proc_bar_progress",
+                                        "dependency": "WaitForProcessingBar",
+                                        "searchArea": [],
+                                        "midPoint": []
+                                }
+
+                        }
+                },
+                {
+                        "Name": "WatchForOverweight",
+                        "Monitor": {
+                                "Request": {
+                                        "imageName": "overweight_icon",
+                                        "imageType": "Ui",
+                                        "type": 0
+                                },
+                                "Event": {
+                                        "type": 5,
+                                        "imageName": "overweight_icon",
+                                        "dependency": "None",
+                                        "searchArea": [],
+                                        "midPoint": []
+                                }
+
+                        }
+                }
+        ],
+        "NextSet": {
+            "Type": "Monitor",
+            "Name": "WatchForOverweight"
+        }
+    },
+    {
+        "SetType": 1,
+        "TaskSet": [
+            {
+                "Name": "ReSupply",
+                "ActionSet": [
+                    {
+                            "actionType": 7,
+                            "actionInfo": 3,
+                            "button": "r",
+                            "delay": 1000
+                    },
+                    {
+                            "actionType": 7,
+                            "actionInfo": 3,
+                            "button": "3",
+                            "delay": 1000
+                    },
+                    {
+                            "actionType": 2,
+                            "actionInfo": 2,
+                            "imageName": "resupply",
+                            "imageType": "Bartering",
+                            "mouseButton": "left",
+                            "monitor": false,
+                            "returnData": false
+                    },
+                    {
+                            "actionType": 7,
+                            "actionInfo": 3,
+                            "button": "enter",
+                            "delay": 1000
+                    }
+                ]
+            },
+            {
+                "Name": "ResetShip",
+                "ActionSet": [
+                    {
+                            "actionType": 2,
+                            "actionInfo": 2,
+                            "imageName": "carrack_checked_out",
+                            "imageType": "Bartering",
+                            "mouseButton": "left",
+                            "monitor": false,
+                            "returnData": false
+                    },
+                    {
+                            "actionType": 2,
+                            "actionInfo": 2,
+                            "imageName": "check_in",
+                            "imageType": "Bartering",
+                            "mouseButton": "left",
+                            "monitor": false,
+                            "returnData": false
+                    },
+                    {
+                            "actionType": 2,
+                            "actionInfo": 2,
+                            "imageName": "carrack_checked_in",
+                            "imageType": "Bartering",
+                            "mouseButton": "left",
+                            "monitor": false,
+                            "returnData": false
+                    },
+                    {
+                            "actionType": 2,
+                            "actionInfo": 2,
+                            "imageName": "repair_ship_gear",
+                            "imageType": "Bartering",
+                            "mouseButton": "left",
+                            "monitor": false,
+                            "returnData": false
+                    },
+                    {
+                            "actionType": 7,
+                            "actionInfo": 3,
+                            "button": "enter",
+                            "delay": 1000
+                    },
+                    {
+                            "actionType": 2,
+                            "actionInfo": 2,
+                            "imageName": "carrack_checked_in",
+                            "imageType": "Bartering",
+                            "mouseButton": "left",
+                            "monitor": false,
+                            "returnData": false
+                    },
+                    {
+                            "actionType": 2,
+                            "actionInfo": 2,
+                            "imageName": "check_out",
+                            "imageType": "Bartering",
+                            "mouseButton": "left",
+                            "monitor": false,
+                            "returnData": false
+                    },
+                    {
+                            "actionType": 2,
+                            "actionInfo": 2,
+                            "imageName": "carrack_checked_out",
+                            "imageType": "Bartering",
+                            "mouseButton": "left",
+                            "monitor": false,
+                            "returnData": false
+                    },
+                    {
+                            "actionType": 2,
+                            "actionInfo": 2,
+                            "imageName": "load_cargo",
+                            "imageType": "Bartering",
+                            "mouseButton": "left",
+                            "monitor": false,
+                            "returnData": false
+                    }
+                ]
+            },
+            {
+                "Name": "LoadShip",
+                "ActionSet": [
+                    {
+                            "actionType": 2,
+                            "actionInfo": 1,
+                            "scrollToFind": 16,
+                            "imageName": "outgoing_storage_item",
+                            "imageType": "Bartering",
+                            "mouseButton": "right",
+                            "monitor": false,
+                            "returnData": false
+                    },
+                    {
+                            "actionType": 7,
+                            "actionInfo": 3,
+                            "button": "1",
+                            "delay": 1000
+                    },
+                    {
+                            "actionType": 7,
+                            "actionInfo": 3,
+                            "button": "0",
+                            "delay": 1000
+                    },
+                    {
+                            "actionType": 7,
+                            "actionInfo": 3,
+                            "button": "enter",
+                            "delay": 1000
+                    },
+                    {
+                            "actionType": 7,
+                            "actionInfo": 3,
+                            "button": "esc",
+                            "delay": 1000
+                    },
+                    {
+                            "actionType": 7,
+                            "actionInfo": 3,
+                            "button": "esc",
+                            "delay": 1000
+                    },
+                    {
+                            "actionType": 7,
+                            "actionInfo": 3,
+                            "button": "esc",
+                            "delay": 1000
+                    }
+                ]
+            },
+            {
+                "Name": "BoardShip",
+                "ActionSet": [
+                    {
+                            "actionType": 2,
+                            "actionInfo": 1,
+                            "scrollToFind": 16,
+                            "imageName": "board_button",
+                            "imageType": "Bartering",
+                            "mouseButton": "left",
+                            "delay": 2000,
+                            "monitor": false,
+                            "returnData": false
+                    },
+                    {
+                            "actionType": 2,
+                            "actionInfo": 1,
+                            "scrollToFind": 16,
+                            "imageName": "board_button",
+                            "imageType": "Bartering",
+                            "mouseButton": "left",
+                            "delay": 4000,
+                            "monitor": false,
+                            "returnData": false
+                    },
+                    {
+                            "actionType": 7,
+                            "actionInfo": 3,
+                            "button": "esc",
+                            "delay": 1000
+                    },
+                    {
+                            "actionType": 7,
+                            "actionInfo": 3,
+                            "button": "3",
+                            "delay": 1000
+                    },
+                    {
+                            "actionType": 2,
+                            "actionInfo": 1,
+                            "scrollToFind": 16,
+                            "imageName": "outgoing_menu_item",
+                            "imageType": "Bartering",
+                            "mouseButton": "right",
+                            "monitor": false,
+                            "returnData": false
+                    },
+                    {
+                            "actionType": 2,
+                            "actionInfo": 2,
+                            "imageName": "barter_path_icon",
+                            "imageType": "Bartering",
+                            "mouseButton": "left",
+                            "monitor": false,
+                            "returnData": false
+                    },
+                    {
+                            "actionType": 7,
+                            "actionInfo": 3,
+                            "button": "t",
+                            "delay": 500
+                    }
+                ]
+            },
+            {
+                "Name": "SailToBarter",
+                "ActionSet": [
+                    {
+                        "actionType": 3,
+                        "actionInfo": 2,
+                        "monitorName": "WaitForAnchorIcon"
+                    },
+                    {
+                        "actionType": 2,
+                        "actionInfo": 2,
+                        "imageName": "barter_button",
+                        "imageType": "Bartering",
+                        "mouseButton": "left",
+                        "monitor": false,
+                        "returnData": false
+                    },
+                    {
+                        "actionType": 5,
+                        "actionInfo": 3,
+                        "button": "s",
+                        "delay": 4000
+                    },
+                    {
+                        "actionType": 6,
+                        "actionInfo": 3,
+                        "button": "s",
+                        "delay": 500
+                    }
+                ]
+            },
+            {
+                "Name": "ReturnToIlya",
+                "ActionSet": [
+                    {
+                        "actionType": 6,
+                        "actionInfo": 3,
+                        "button": "alt+f",
+                        "delay": 500
+                    },
+                    {
+                        "actionType": 3,
+                        "actionInfo": 2,
+                        "monitorName": "WaitForDisembarkIcon"
+                    },
+                    {
+                        "actionType": 2,
+                        "actionInfo": 2,
+                        "imageName": "disembark_button",
+                        "imageType": "Bartering",
+                        "mouseButton": "left",
+                        "delay": 2000,
+                        "monitor": false,
+                        "returnData": false
+                    },
+                    {
+                        "actionType": 2,
+                        "actionInfo": 2,
+                        "imageName": "disembark_button",
+                        "imageType": "Bartering",
+                        "mouseButton": "left",
+                        "delay": 2000,
+                        "monitor": false,
+                        "returnData": false
+                    }
+                ]
+            },
+            {
+                "Name": "UnloadShip",
+                "ActionSet": [
+                    {
+                        "actionType": 7,
+                        "actionInfo": 3,
+                        "button": "r",
+                        "delay": 500
+                    },
+                    {
+                        "actionType": 7,
+                        "actionInfo": 3,
+                        "button": "2",
+                        "delay": 500
+                    },
+                    {
+                        "actionType": 2,
+                        "actionInfo": 2,
+                        "imageName": "carrack_checked_out",
+                        "imageType": "Bartering",
+                        "mouseButton": "left",
+                        "monitor": false,
+                        "returnData": false
+                    },
+                    {
+                        "actionType": 2,
+                        "actionInfo": 2,
+                        "imageName": "load_cargo",
+                        "imageType": "Bartering",
+                        "mouseButton": "left",
+                        "monitor": false,
+                        "returnData": false
+                    },
+                    {
+                        "actionType": 2,
+                        "actionInfo": 1,
+                        "scrollToFind": 16,
+                        "imageName": "incoming_ship_item",
+                        "imageType": "Bartering",
+                        "mouseButton": "right",
+                        "monitor": false,
+                        "returnData": false
+                    },
+                    {
+                        "actionType": 7,
+                        "actionInfo": 3,
+                        "button": "f",
+                        "delay": 500
+                    },
+                    {
+                        "actionType": 7,
+                        "actionInfo": 3,
+                        "button": "enter",
+                        "delay": 500
+                    },
+                    {
+                        "actionType": 7,
+                        "actionInfo": 3,
+                        "button": "esc",
+                        "delay": 500
+                    },
+                    {
+                        "actionType": 7,
+                        "actionInfo": 3,
+                        "button": "esc",
+                        "delay": 500
+                    },
+                    {
+                        "actionType": 7,
+                        "actionInfo": 3,
+                        "button": "esc",
+                        "delay": 500
+                    }
+                ]
+            }
+        ],
+        "MonitorSet": [
+            {
+                "Name": "WaitForAnchorIcon",
+                "Monitor": {
+                    "Request": {
+                        "imageName": "anchor_icon",
+                        "imageType": "Bartering",
+                        "type": 0
+                    },
+                    "Event": {
+                        "type": 4,
+                        "imageName": "anchor_icon",
+                        "dependency": "None",
+                        "searchArea": [],
+                        "midPoint": []
+                    }
+
+                }
+            },
+            {
+                "Name": "WaitForDisembarkIcon",
+                "Monitor": {
+                    "Request": {
+                        "imageName": "disembark_button",
+                        "imageType": "Bartering",
+                        "type": 0
+                    },
+                    "Event": {
+                        "type": 4,
+                        "imageName": "disembark_button",
+                        "dependency": "None",
+                        "searchArea": [],
+                        "midPoint": []
+                    }
+
+                }
+            }
+        ],
+        "NextSet": {}
+    }
+]

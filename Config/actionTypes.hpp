@@ -1,0 +1,6 @@
+#ifndef ACTIONTYPES_HPP
+#define ACTIONTYPES_HPP
+
+
+
+#endif // ACTIONTYPES_HPP
